@@ -1,0 +1,105 @@
+.main-body {
+background: #009FFF;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #ec2F4B, #009FFF);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #ec2F4B, #009FFF); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+  min-height: 100vh;
+  margin: 0;
+}
+
+.todo-list-main-div {
+  background-color: white;
+  width: 500px;
+  max-height: 750px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.todo-list-main-div h1 {
+  margin: 0 0 10px 0;
+  font-size: 1.6rem;
+}
+
+.todo-list-main-div h3 {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.todo-task-input-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  padding: 10px 20px;
+}
+
+#add-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  border: none;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+#add-button:hover {
+  transform: scale(1.08);
+}
+
+#add-button:active {
+  transform: scale(0.95);
+}
+
+.tasks-list {
+  width: 95%;
+  margin: auto;
+  list-style: none;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.tasks-list li {
+  margin: 0px;
+}
+
+.task {
+  background: #f7f8fa;
+  border-radius: 6px;
+  padding: 10px 14px;
+  align-items: center;
+  transition: background-color 0.15s ease;
+}
+
+.task:hover {
+  background: #eef1f5;
+}
+
+.task b {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.task-buttons {
+  display: flex;
+  column-gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Custom scrollbar so overflowed tasks don't look broken */
+.tasks-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.tasks-list::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
